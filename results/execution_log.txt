@@ -1,0 +1,21 @@
+
+GPU-ACCELERATED IMAGE PROCESSING
+
+Author: Kim Arina
+GPU: Tesla T4
+CUDA: 13.0
+PyTorch: 2.14.1+cu130
+
+Image resolution: 640 x 427
+Iterations: 20
+
+BENCHMARK RESULTS
+
+              Filter  CPU Time (ms)  GPU Time (ms)   Speedup  Correctness
+           Grayscale       1.055298       0.089511 11.789635         True
+       Gaussian Blur       7.475003       0.330724 22.601950         True
+Sobel Edge Detection       7.607339       0.826783  9.201131         True
+          Sharpening       7.086779       0.355674 19.924940         True
+
+All correctness tests passed:
+True
